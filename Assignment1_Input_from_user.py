@@ -1,0 +1,6 @@
+print("Enter Your Name : ")
+Name = input("")
+print("Hello ", Name)
+print("Enter your Age :")
+Age = int(input(""))
+print("My Age  is :", Age+1)
